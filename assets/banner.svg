@@ -1,46 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="Product Skills - 16 classic product books, as coaching skills for your AI agent">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Product Skills - 16 product books, as coaching skills for your AI agent">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1020"/>
-      <stop offset="0.55" stop-color="#1e1b4b"/>
-      <stop offset="1" stop-color="#312e81"/>
-    </linearGradient>
-    <radialGradient id="glow" cx="0.12" cy="0.2" r="0.6">
-      <stop offset="0" stop-color="#6366f1" stop-opacity="0.45"/>
-      <stop offset="1" stop-color="#6366f1" stop-opacity="0"/>
-    </radialGradient>
     <style>
-      .ff { font-family: "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+      .hand { font-family: "Segoe Print", "Bradley Hand", "Comic Sans MS", "Comic Sans", cursive; }
     </style>
   </defs>
 
-  <rect width="1200" height="400" fill="url(#bg)"/>
-  <rect width="1200" height="400" fill="url(#glow)"/>
-
-  <!-- accent bar -->
-  <rect x="80" y="86" width="66" height="6" rx="3" fill="#38bdf8"/>
+  <!-- paper -->
+  <rect width="1200" height="340" fill="#f6f4ee"/>
+  <!-- subtle frame -->
+  <rect x="26" y="26" width="1148" height="288" rx="16" fill="none" stroke="#d9d3c7" stroke-width="1.5"/>
 
   <!-- title -->
-  <text class="ff" x="78" y="176" font-size="86" font-weight="800" fill="#ffffff" letter-spacing="-1.5">Product Skills</text>
+  <text class="hand" x="82" y="158" font-size="78" font-weight="600" fill="#2b2724" letter-spacing="0.5">Product Skills</text>
+
+  <!-- hand-drawn underline -->
+  <path d="M90 178 C 180 170, 260 186, 340 178 S 490 170, 556 180"
+        fill="none" stroke="#2b2724" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
 
   <!-- subtitle -->
-  <text class="ff" x="80" y="230" font-size="29" fill="#c7d2fe">16 classic product books, as coaching skills for your AI agent.</text>
-
-  <!-- themes -->
-  <text class="ff" x="80" y="280" font-size="17" font-weight="600" fill="#a5b4fc" letter-spacing="1.5">STRATEGY &#183; DISCOVERY &#183; DESIGN &#183; METRICS &#183; GROWTH &#183; EXPERIMENTS &#183; LEADERSHIP</text>
+  <text class="hand" x="84" y="222" font-size="27" fill="#6f685f">16 product books, as coaching skills for your AI agent</text>
 
   <!-- footer -->
-  <text class="ff" x="80" y="346" font-size="20" fill="#cbd5e1">Free and open source &#183; github.com/vikast908/Awesome-Product-Skills</text>
-
-  <!-- decorative book spines -->
-  <g opacity="0.92">
-    <rect x="858"  y="140" width="24" height="190" rx="5" fill="#38bdf8"/>
-    <rect x="892"  y="95"  width="24" height="235" rx="5" fill="#f59e0b"/>
-    <rect x="926"  y="165" width="24" height="165" rx="5" fill="#a78bfa"/>
-    <rect x="960"  y="115" width="24" height="215" rx="5" fill="#34d399"/>
-    <rect x="994"  y="145" width="24" height="185" rx="5" fill="#fb7185"/>
-    <rect x="1028" y="85"  width="24" height="245" rx="5" fill="#22d3ee"/>
-    <rect x="1062" y="170" width="24" height="160" rx="5" fill="#818cf8"/>
-    <rect x="1096" y="125" width="24" height="205" rx="5" fill="#e2e8f0"/>
-  </g>
+  <text class="hand" x="84" y="284" font-size="17" fill="#9a9384">free &amp; open source</text>
 </svg>
