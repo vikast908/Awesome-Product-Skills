@@ -1,3 +1,5 @@
+![Product Skills - 16 classic product books, as coaching skills for your AI agent](./assets/banner.svg)
+
 # Product Skills
 
 **Sixteen coaching skills for day-to-day product work, each grounded in one classic product book.**
