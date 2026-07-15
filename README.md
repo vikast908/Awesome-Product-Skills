@@ -1,4 +1,4 @@
-![Product Skills - 16 classic product books, as coaching skills for your AI agent](./assets/banner.svg)
+![Awesome Product Skills - 16 classic product books, as coaching skills for your AI agent](./assets/banner.png)
 
 # Product Skills
 
